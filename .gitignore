@@ -1,0 +1,7 @@
+# .gitignore 文件内容
+config.php          # 忽略真实的数据库配置
+uploads/*           # 忽略用户上传的CSV文件
+exports/*           # 忽略生成的结果文件
+task_logs/*         # 忽略日志文件
+.DS_Store           # Mac系统垃圾文件
+Thumbs.db           # Windows系统垃圾文件
